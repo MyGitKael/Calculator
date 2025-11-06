@@ -1,0 +1,120 @@
+/* Reset Básico */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0; /* Cor de fundo suave */
+}
+
+/* Container da Calculadora */
+.calculator-container {
+  width: 320px; /* Largura padrão de uma calculadora */
+  background-color: #f7f7f7;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+
+/* --- Estilização do Display --- */
+.calculator-display {
+  padding: 10px 5px;
+  text-align: right;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.calculator-display .history {
+  height: 20px;
+  color: #666;
+  font-size: 0.9em;
+  padding-right: 5px;
+}
+
+.calculator-display .current-value {
+  font-size: 3em;
+  font-weight: 300;
+  color: #333;
+  white-space: nowrap; 
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.2;
+}
+
+
+/* --- Estilização do Keypad (Teclado) --- */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px; /* Espaçamento entre os botões */
+}
+
+/* Estilo Básico do Botão */
+.calculator-button {
+  height: 48px;
+  font-size: 1.3em;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.1s, color 0.1s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+}
+
+/* Botões de Dígito (0-9, .) */
+.calculator-button.digit {
+  background-color: #ffffff;
+  color: #333;
+  font-weight: 400;
+}
+
+.calculator-button.digit:hover {
+  background-color: #e0e0e0;
+}
+
+.calculator-button.digit:active {
+  background-color: #d0d0d0;
+}
+
+/* Botões de Operação (+, -, ×, ÷) e Utilidade (%, CE, C, ←) */
+.calculator-button.operator,
+.calculator-button.utility {
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: 400;
+}
+
+.calculator-button.operator:hover,
+.calculator-button.utility:hover {
+  background-color: #dcdcdc;
+}
+
+.calculator-button.operator:active,
+.calculator-button.utility:active {
+  background-color: #cacaca;
+}
+
+/* Botão de Igual (=) */
+.calculator-button.equals {
+  background-color: #0078d7;
+  color: white;
+  font-weight: 500;
+}
+
+.calculator-button.equals:hover {
+  background-color: #005a9e;
+}
+
+.calculator-button.equals:active {
+  background-color: #004578;
+}
